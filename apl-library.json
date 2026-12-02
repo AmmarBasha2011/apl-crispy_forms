@@ -1,0 +1,18 @@
+{
+  "name": "crispy_forms",
+  "version": "1.0.0",
+  "title": "مكتبة crispy_forms للغة APL",
+  "description": "نماذج جانغو. كلمات عربية للغة APL تلف حزمة crispy_forms.",
+  "entry": "crispy_forms_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-crispy-forms"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "crispy_forms"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-crispy_forms"
+}
