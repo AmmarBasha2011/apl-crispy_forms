@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة crispy_forms للغة APL
 
 نماذج جانغو. كلمات عربية للغة APL تلف حزمة Python الحقيقية `crispy_forms`.
